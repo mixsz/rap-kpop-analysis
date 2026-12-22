@@ -13,4 +13,4 @@ Python 3.13
 
 `pip install pandas numpy matplotlib seaborn scipy vaderSentiment ipykernel nltk`
 
-A pasta data/ não vai pro repositório. Depois de baixar os arquivos acima, rodar os notebooks na ordem 01, 02 e 03: cada um gera os arquivos que o próximo lê, também dentro de data/.
+A pasta data/ não vai pro repositório. Depois de baixar os arquivos acima, rodar os notebooks na ordem 01, a 04: cada um gera os arquivos que o próximo lê, também dentro de data/.
