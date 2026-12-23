@@ -1,8 +1,7 @@
-# rap-kpop-analysis
-
 ## Links
-- Letras: https://www.kaggle.com/datasets/carlosgdcj/genius-song-lyrics-with-language-information (precisa de conta no Kaggle)
-  - baixar o CSV do dataset e colocar em data/
+- Letras: https://www.kaggle.com/datasets/carlosgdcj/genius-song-lyrics-with-language-information
+  - o notebook 01 baixa o dataset sozinho com o kagglehub (pode pedir login no Kaggle)
+  - o arquivo filtrado rap_en.csv sozinho tem 2,1 GB, então é preciso ter espaço livre em disco
 - NRC Emotion Lexicon: http://saifmohammad.com/WebPages/NRC-Emotion-Lexicon.htm
   - clicar em "Download the NRC Word-Emotion Association Lexicon";
   - dentro do zip, usar o arquivo NRC-Emotion-Lexicon-Wordlevel-v0.92.txt;
@@ -11,6 +10,6 @@
 ## Installs
 Python 3.13
 
-`pip install pandas numpy matplotlib seaborn scipy vaderSentiment ipykernel nltk`
+`pip install pandas numpy matplotlib seaborn scipy vaderSentiment nltk kagglehub ipykernel`
 
-A pasta data/ não vai pro repositório. Depois de baixar os arquivos acima, rodar os notebooks na ordem 01, a 04: cada um gera os arquivos que o próximo lê, também dentro de data/.
+A pasta data/ não vai pro repositório. Rodar os notebooks na ordem 01, 02, 03 e 04: cada um gera os arquivos que o próximo lê, também dentro de data/.
