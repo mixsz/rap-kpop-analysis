@@ -11,6 +11,6 @@
 ## Installs
 Python 3.13
 
-`pip install pandas numpy matplotlib seaborn scipy vaderSentiment nltk kagglehub ipykernel`
+`pip install -r requirements.txt`
 
-A pasta data/ não vai pro repositório. Rodar os notebooks na ordem 01, 02, 03 e 04: cada um gera os arquivos que o próximo lê, também dentro de data/.
+A pasta data/ não vai pro repositório. Rodar os notebooks na ordem, de 01 a 07: os primeiros geram os arquivos que os seguintes leem, também dentro de data/.
