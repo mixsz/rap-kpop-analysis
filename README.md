@@ -13,6 +13,8 @@ As letras vêm do Genius, em inglês. As de k-pop são traduções, o que deve s
 - **Letra vs som:** o sentimento da letra quase não acompanha o do som. A correlação é de 0,10 no k-pop e de 0,04 no rap, esta sem significância.
 - **Evolução:** de 2010-2014 para 2020+ os temas mudaram pouco. Só amizade e crítica social mudaram de forma detectável, ambas em queda no k-pop.
 
+Abaixo, dois desses resultados em gráfico. Os demais gráficos estão nos notebooks.
+
 ### Sentimento das letras
 
 ![Proporção de músicas negativas, neutras e positivas por gênero](imagens/sentimento.png)
